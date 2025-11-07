@@ -1,26 +1,59 @@
 @import "tailwindcss";
+@plugin "daisyui"
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+    /* Light theme */
+:root[data-theme='mystic_light'] {
+    --p: 124 93 250;   /* primary (#7C5DFA) */
+    --pf: 146 119 255; /* primary-focus (#9277FF) */
+    --pc: 255 255 255; /* primary-content */
+
+    --s: 30 33 57;     /* secondary (#1E2139) */
+    --sf: 37 41 69;    /* secondary-focus (#252945) */
+    --sc: 255 255 255; /* secondary-content */
+
+    --a: 236 87 87;    /* accent (#EC5757) */
+    --af: 255 151 151; /* accent-focus (#FF9797) */
+    --ac: 255 255 255; /* accent-content */
+
+    --n: 20 22 37;     /* neutral (#141625) */
+    --nc: 255 255 255; /* neutral-content */
+
+    --b1: 248 248 251; /* base-100 (#F8F8FB) */
+    --b2: 223 227 250; /* base-200 (#DFE3FA) */
+    --b3: 136 142 176; /* base-300 (#888EB0) */
+    --bc: 12 14 22;    /* base-content (#0C0E16) */
+
+    --in: 126 136 195;
+    --su: 51 214 159;
+    --wa: 255 143 0;
+    --er: 236 87 87;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Dark theme */
+:root[data-theme='mystic_dark'] {
+    --p: 124 93 250;
+    --pf: 146 119 255;
+    --pc: 255 255 255;
+
+    --s: 37 41 69;
+    --sf: 30 33 57;
+    --sc: 255 255 255;
+
+    --a: 236 87 87;
+    --af: 255 151 151;
+    --ac: 255 255 255;
+
+    --n: 12 14 22;
+    --nc: 255 255 255;
+
+    --b1: 20 22 37;
+    --b2: 30 33 57;
+    --b3: 37 41 69;
+    --bc: 223 227 250;
+
+    --in: 126 136 195;
+    --su: 51 214 159;
+    --wa: 255 143 0;
+    --er: 236 87 87;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
